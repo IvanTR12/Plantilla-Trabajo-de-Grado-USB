@@ -4,87 +4,12 @@
 \printbibliography[heading=none, category=cited]
 
 
-%\subsection*{Bibliografías}
+%\subsection*{Bibliografías} % Si deseas incluir todas las referencias, incluso las no citadas, puedes usar esta sección
 %\printbibliography[heading=none, notcategory=cited]
 
-
-
 \titulo{Anexos}
-
 \setcounter{figure}{0}
-
 \renewcommand{\figurename}{Anexo}
 \renewcommand{\thefigure}{\Alph{figure}} % <-- ¡El cambio de formato!
 \renewcommand{\tablename}{Anexo}
 \renewcommand{\thetable}{\Alph{figure}}
-
-
-    \begin{figure}[ht!]
-        \centering
-        \caption[]{Lista Maestra Métodos de Ensayos de Sika (Página 1)}
-        \includegraphics[
-            width=0.8 \linewidth, % Ajusta el ancho al de la línea
-            page=1 % Especifica el número de página a incluir en esta iteración
-        ]{Anexos/6. LISTA MAESTRA DE METODOS ed5.pdf}
-        \label{Fig:ListaMaestraMetodos-1}
-    \end{figure}
-
-    \newpage 
-
-\noindent % Asegura que el bucle comience en una nueva línea limpia
-\foreach \n in {2, ..., 4} % �� ¡IMPORTANTE! Cambia '15' por el número TOTAL de páginas de tu PDF
-{
-    \begin{figure}[ht!]
-        \centering
-        \caption[]{Lista Maestra Métodos de Ensayos de Sika (Página \n)}
-        \includegraphics[
-            width=0.9 \linewidth, % Ajusta el ancho al de la línea
-            page=\n % Especifica el número de página a incluir en esta iteración
-        ]{Anexos/6. LISTA MAESTRA DE METODOS ed5.pdf}
-        \label{Fig:ListaMaestraMetodos-\n}
-    \end{figure}
-
-    \newpage 
-}
-
-\noindent % Asegura que el bucle comience en una nueva línea limpia
-\foreach \n in {1, ..., 3} % �� ¡IMPORTANTE! Cambia '15' por el número TOTAL de páginas de tu PDF
-{
-    \begin{figure}[ht!]
-        \centering
-        \caption[]{Lista Maestra Métodos de Ensayos de Sika (Página \n)}
-        \includegraphics[
-            width=0.9 \linewidth, % Ajusta el ancho al de la línea
-            page=\n % Especifica el número de página a incluir en esta iteración
-        ]{Anexos/6.LISTA MAESTRA PRODUCTO TERMINADO.pdf}
-        \label{Fig:ListaMaestraEspecificaciones-\n}
-    \end{figure}
-
-    \newpage 
-}
-
-\noindent % Asegura que el bucle comience en una nueva línea limpia
-\foreach \n in {1, ..., 3} % �� ¡IMPORTANTE! Cambia '15' por el número TOTAL de páginas de tu PDF
-{
-    \begin{figure}[ht!]
-        \centering
-        \caption[]{Propuesta de Manual De Procesos De Gestión De Productos Fuera De Especificación  (Página \n)}
-        \includegraphics[
-            width=0.9 \linewidth, % Ajusta el ancho al de la línea
-            page=\n % Especifica el número de página a incluir en esta iteración
-        ]{MANUAL DE PROCESOS DE GESTIÓN DE PRODUCTOS FUERA DE ESPECIFICACIÓN.pdf}
-        \label{Fig:PropuestaManual-\n}
-    \end{figure}
-
-    \newpage 
-}
-
-    \begin{figure}[h!]
-        \centering
-        \caption[]{Etiqueta de Identificación de Producto No Conforme}
-        \includegraphics[
-            width=0.9 \linewidth, % Ajusta el ancho al de la línea
-            page=1 % Especifica el número de página a incluir en esta iteración
-        ]{Anexos/Etiqueta.pdf}
-        \label{Fig:Etiqueta}
-    \end{figure}

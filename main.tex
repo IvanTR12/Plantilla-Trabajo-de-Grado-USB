@@ -34,7 +34,9 @@
 
 \setglossarypreamble[acronym]{\vspace*{18pt}}
 
-\addbibresource{pasantia.bib}
+\addbibresource{bibliografias.bib}
+\DeclareBibliographyCategory{cited}
+\AtEveryCitekey{\addtocategory{cited}{\thefield{entrykey}}}
 
 \titleformat*{\section}{\vspace*{2cm}
 \fontsize{14pt}{0pt}\bfseries}
@@ -43,27 +45,22 @@
 \titlespacing*{\subsection}{0pt}{18pt}{18pt}
 \titlespacing*{\subsubection}{0pt}{18pt}{18pt}
 
-\DeclareBibliographyCategory{cited}
-\AtEveryCitekey{\addtocategory{cited}{\thefield{entrykey}}}
-
 \geometry{
     letterpaper,
     left=3cm,
     right=2cm,
     top=2cm,
-    bottom=2cm}
+    bottom=2cm} %Margenes
 
 
 \makeglossaries
 
 \renewcommand{\cfttabpresnum}{Cuadro }
-
 \renewcommand{\cfttabaftersnum}{: }
 
 \setlength{\cfttabnumwidth}{5em}
 
 \renewcommand{\cftfigpresnum}{Figura }
-
 \renewcommand{\cftfigaftersnum}{: }
 
 \setlength{\cftfignumwidth}{5em}
@@ -72,22 +69,12 @@
 \widowpenalty=10000
 
 
-\newacronym{anc}{ANC}{Almacén de No Conforme}
-\newacronym{ods}{ODS}{Objetivo de Desarrollo Sostenible}
-\newacronym{covenin}{COVENIN}{Consejo Venezolano de Normalización y Calidad}
-\newacronym{ghg}{GHG}{Gases de Efecto Invernadero}
-\newacronym{esg}{ESG}{Environmental, Social and Governance}
-\newacronym{onu}{ONU}{Organización de las Naciones Unidas}
-\newacronym{pyl}{P\&L}{Ganancias y Pérdidas}
-\newacronym{iyd}{I+D}{Investigación y Desarrollo}
-\newacronym{sencamer}{SENCAMER}{Servicio Autónomo Nacional de Normalización, Calidad, Metrología y Reglamentaciones Técnicas}
-\newacronym{conq}{CONQ}{Costo de No Calidad}
 
 \hypersetup{
-    pdftitle = {Recuperación de Productos Fuera de Especificación en el Sector de Pinturas, Recubrimientos y Construcción},
-    pdfauthor = {Ivan Eduardo Carlos Tortolero Rincones},
-    pdfsubject = {Informe de Pasantía},
-    pdfkeywords = {Productos No Conformes, Recuperación de Valor, Normas COVENIN, Sostenibilidad Industrial, Ingeniería de Procesos}
+    pdftitle = {Nombre de Proyecto},
+    pdfauthor = {Autor},
+    pdfsubject = {Informe de Pasantía/Proyecto de Grado},
+    pdfkeywords = {Keywords}
 }
 
 \begin{document}
@@ -136,35 +123,33 @@
 
 \begin{titlepage}
   \centering
-
-  % Logo (Reemplaza "logo.png" con el nombre de tu archivo de logo)
-  \includegraphics[width=0.2\textwidth]{logo.png}\\[0.2cm] % Adjust width as needed
+  \includegraphics[width=0.2\textwidth]{Imagenes/logo.png}\\[0.2cm] % Adjust width as needed
 \begin{singlespace}
   UNIVERSIDAD SIMÓN BOLÍVAR\\
     DECANATO DE ESTUDIOS PROFESIONALES\\
-COORDINACIÓN DE INGENIERÍA QUÍMICA\\
+COORDINACIÓN DE INGENIERÍA CARRERA\\
 \end{singlespace}
     
 \vspace*{\fill}
-{\textbf{\MakeUppercase{Recuperación de Productos Fuera de Especificación en el Sector de Pinturas, Recubrimientos y Construcción}}}\\
+{\textbf{\MakeUppercase{TITULO}}}\\
 \vspace*{\fill}
 Por:\\
-Ivan Eduardo Carlos Tortolero Rincones\\
+Autor\\
 
 
 
 \vspace*{\fill}
 
 \begin{singlespace}
-\textbf{INFORME DE PASANTÍA}\\
+\textbf{INFORME DE PASANTÍA/PROYECTO DE GRADO}\\
 Presentado ante la Ilustre Universidad Simón Bolívar\\
 como requisito parcial para optar al título de\\
-Ingeniería Química\\  
+Ingeniería CARRERA\\  
 \end{singlespace}
 
 
 \vspace*{\fill}
-Sartenejas, Febrero de 2026
+Sartenejas, MES de AÑO
 
 \end{titlepage}
 
@@ -172,21 +157,19 @@ Sartenejas, Febrero de 2026
 
 \begin{titlepage}
   \centering
-
-  % Logo (Reemplaza "logo.png" con el nombre de tu archivo de logo)
-  \includegraphics[width=0.2\textwidth]{logo.png}\\[0.2cm] % Adjust width as needed
+  \includegraphics[width=0.2\textwidth]{Imagenes/logo.png}\\[0.2cm] % Adjust width as needed
 
 \begin{singlespace}
   UNIVERSIDAD SIMÓN BOLÍVAR\\
     DECANATO DE ESTUDIOS PROFESIONALES\\
-COORDINACIÓN DE INGENIERÍA QUÍMICA\\
+COORDINACIÓN DE INGENIERÍA CARRERA\\
 \end{singlespace}
 
 \vspace*{\fill}
-{\textbf{\MakeUppercase{Recuperación de Productos Fuera de Especificación en el Sector de Pinturas, Recubrimientos y Construcción}}}\\
+{\textbf{\MakeUppercase{titulo}}}\\
 \vspace*{\fill}
 Por:\\
-Ivan Eduardo Carlos Tortolero Rincones\\
+Autor\\
 
 
 \vspace*{\fill}
@@ -194,40 +177,40 @@ Ivan Eduardo Carlos Tortolero Rincones\\
 Realizado con la asesoría de:\\
 
 \begin{singlespace}
-Tutor Académico: Prof. Fernando Morales\\
-Tutor Industrial: Lic. Patricia Semeco
+Tutor Académico: \\
+Tutor Industrial: 
 \end{singlespace}
 
 
 \vspace*{\fill}
 
 \begin{singlespace}
-\textbf{INFORME DE PASANTÍA}\\
+\textbf{INFORME DE PASANTÍA/PROYECTO DE GRADO}\\
 Presentado ante la Ilustre Universidad Simón Bolívar\\
 como requisito parcial para optar al título de\\
-Ingeniería Química\\  
+Ingeniería CARRERA\\  
 \end{singlespace}
 
 
 \vspace*{\fill}
-Sartenejas, Febrero de 2026
+Sartenejas, MES de AÑO
 
 \end{titlepage}
 
 \include{acta}
 
 \pagenumbering{roman}
-\setcounter{page}{4}
+\setcounter{page}{4} %Revisar enumeración de páginas
 
 \newpage
-\include{Resumen}
+\include{Capitulos/Resumen}
 
 
 \newpage
-\include{dedicatorias}
+\include{Capitulos/dedicatorias}
 
 \newpage
-\include{agradecimientos}
+\include{Capitulos/agradecimientos}
 
 \newpage
 \tableofcontents
@@ -252,13 +235,13 @@ Sartenejas, Febrero de 2026
 \newpage
 
 \setlength{\parskip}{18pt}
-\include{Introduccion}
+\include{Capitulos/Introduccion}
 \setcounter{section}{0}
-\include{Empresa}
-\include{Marco}
-\include{Metodologia}
-\include{Resultados}
-\include{Conclusiones}
-\include{Referencias}
+\include{Capitulos/Empresa}
+\include{Capitulos/Marco}
+\include{Capitulos/Metodologia}
+\include{Capitulos/Resultados}
+\include{Capitulos/Conclusiones}
+\include{Capitulos/Referencias}
 
 \end{document}
