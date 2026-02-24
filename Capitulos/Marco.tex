@@ -1,0 +1,142 @@
+\capitulo{Marco Teórico}
+\setcounter{subsection}{0}
+
+%Reestructurar
+
+La industria química dedicada a la construcción en Venezuela enfrenta un entorno operativo complejo donde la eficiencia productiva y el cumplimiento de estándares internacionales de calidad son mandatorios para la supervivencia comercial. En la planta de Sika Venezuela, ubicada en Valencia, el manejo de las salidas no conformes representa un nodo crítico de gestión que impacta directamente en la rentabilidad y en el cumplimiento de los objetivos de sostenibilidad corporativa. 
+
+Este proyecto se inserta en una visión de ingeniería de procesos que busca transformar el Almacén de No Conforme (\acrshort{anc}) de un centro de costos y almacenamiento estático en un sistema dinámico de recuperación de valor. 
+
+Esta transición es fundamental para reducir el Costo de No Calidad (\acrshort{conq}), el cual, según estimaciones industriales, puede representar entre el 8\% y el 15\% del total de las ventas de una organización si los fallos internos y externos no son mitigados mediante acciones correctivas y preventivas sistemáticas.\cite{ive_consultores_costes_2025}
+
+\subsection{Marco legal y normativo de la calidad industrial en Venezuela}
+
+La normalización técnica en Venezuela es un proceso regulado por el Estado a través de la Comisión Venezolana de Normas Industriales (\acrshort{covenin}), cuyos lineamientos son ejecutados y supervisados por el Servicio Autónomo Nacional de Normalización, Calidad, Metrología y Reglamentaciones Técnicas (\acrshort{sencamer}). \cite{lawand_covenin_2025} El incumplimiento de estas normas conlleva sanciones legales y, sobre todo, riesgos técnicos inasumibles en proyectos de infraestructura civil. \cite{ive_consultores_costes_2025}
+
+\subsubsection{Requisitos de calidad para pinturas y recubrimientos según \acrshort{covenin}}
+
+La producción de pinturas emulsionadas y recubrimientos arquitectónicos debe alinearse con la Norma Venezolana \acrshort{covenin} 1302:96, la cual sustituye a la versión de 1993 y establece los requisitos mínimos para productos de uso interior y exterior. \cite{covenin_1302_1996}
+
+Esta norma especifica parámetros físicos y químicos que determinan la durabilidad del recubrimiento ante agentes atmosféricos. Cuando un lote de producción no cumple con los límites de viscosidad, tiempo de secado o poder cubriente, el producto es desviado al \acrshort{anc} para su evaluación. \cite{covenin_1302_1996}
+
+Uno de los controles más críticos en el laboratorio de calidad es la determinación de la densidad. La Norma \acrshort{covenin} 737:1999 (2da Revisión) establece el método de ensayo para pinturas, barnices, lacas y productos relacionados. \cite{covenin_737_1999}
+
+La densidad es un indicador indirecto de la carga de sólidos y la correcta dispersión de los pigmentos. Una desviación en la densidad $\rho$, calculada como $\rho = \frac{m}{V}$ mediante el uso de copas de densidad calibradas, sugiere un error en la dosificación de materias primas o una falla en el sistema de agitación del tanque de mezcla. \cite{covenin_737_1999}
+
+\begin{table}[!ht]
+    \centering
+    \caption{Normas \acrshort{covenin} para pinturas y recubrimientos}
+    \begin{tabular}{p{0.26\linewidth}p{0.26\linewidth}p{0.26\linewidth}}
+    \hline
+        Parámetro de Calidad & Norma \acrshort{covenin} & Importancia en el Control de Calidad \\ \hline
+        Pinturas Emulsionadas & 1302:96 & Define requisitos para uso interior/exterior y durabilidad.\cite{covenin_1302_1996} \\ 
+        Densidad & 737:1999 & Asegura la correcta relación masa/volumen y carga de sólidos.\cite{covenin_737_1999} \\ 
+        Colores de Tuberías & 253-76 & Identificación de fluidos en plantas industriales para seguridad.\cite{covenin_1750_1987} \\ 
+        Cedazos de Ensayo & 254:1998 & Estandarización de mallas para análisis granulométrico.\cite{covenin_3515_1999} \\ \hline
+    \end{tabular}
+\end{table}
+
+En la práctica industrial, un lote de pintura con baja densidad suele ser candidato a un reproceso mediante la adición controlada de cargas minerales o pigmentos, mientras que un lote con densidad excesiva requiere la dilución con vehículos específicos, siempre bajo la supervisión de la hoja de ruta técnica para no comprometer el balance de la fórmula original.
+
+\subsubsection{Normativa aplicada a aditivos químicos para el concreto}
+
+La química de aditivos en Venezuela es estrictamente regulada por la Norma \acrshort{covenin} 356-94: 'Aditivos químicos utilizados en el concreto. Especificaciones'.\cite{covenin_356_1994} Esta norma clasifica los aditivos en ocho tipos fundamentales (A al H), cada uno con requisitos de desempeño específicos relacionados con la reducción de agua y la modificación del tiempo de fraguado.
+
+\begin{table}[!ht]
+    \centering
+    \caption{Tipos de Aditivos según la Norma \acrshort{covenin} 356 \cite{covenin_356_1994}}
+    \begin{tabular}{p{0.26\linewidth}p{0.26\linewidth}p{0.26\linewidth}}
+    \hline
+        Tipo de Aditivo & Función Técnica & Requisito Crítico \acrshort{covenin} 356 \\ \hline
+        Tipo A & Reductor de agua & Reducción de al menos 5\% del agua de mezcla. \\ 
+        Tipo B & Retardador & Retarda el tiempo de fraguado inicial y final. \\ 
+        Tipo C & Acelerador & Acelera el fraguado y desarrollo de resistencia inicial. \\ 
+        Tipo F & Reductor de agua (Alto Rango) & Reducción de al menos 12\% a 15\% del agua de mezcla. \\ \hline
+    \end{tabular}
+\end{table}
+
+Para que un aditivo liquido sea aprobado para despacho, debe cumplir con las tolerancias de la norma. Por ejemplo, el contenido de sólidos por secado al horno para aditivos líquidos no debe variar en más de un 5\% del valor nominal especificado por el fabricante.\cite{covenin_356_1994} Asimismo, el peso específico del aditivo no debe diferir en más de un 10\% del valor de diseño.\cite{covenin_356_1994} 
+
+Las muestras deben ser de al menos 1 litro por cada 10,000 litros de aditivo almacenado para garantizar la representatividad estadística del control de calidad.\cite{covenin_356_1994} Un aditivo fuera de especificación en el \acrshort{anc} representa un riesgo de falla estructural en la obra del cliente, por lo que su recuperación debe ser validada mediante ensayos de desempeño en mezclas de concreto de prueba según la norma COVENIN 351-94.\cite{covenin_356_pandectas}
+
+\subsubsection{Estándares para morteros industriales y adhesivos cementicios}
+
+Los morteros de reparación y los adhesivos para baldosas se rigen por normativas que aseguran la adherencia mecánica y química. La Norma COVENIN 3515:1999 establece los requisitos para morteros adhesivos a base de ligantes hidráulicos.\cite{covenin_3515_1999} Estos productos, generalmente suministrados en polvo para ser mezclados con agua en sitio, deben presentar una apariencia de polvo seco, libre de terrones y materiales extraños.\cite{covenin_3515_1999}
+
+El control de calidad en planta para estos materiales incluye el análisis de la pérdida por calentamiento a $110^\circ C$ (Norma COVENIN 3518:1999) y el ensayo de cernido o granulometría (Norma COVENIN 3519:1999).\cite{covenin_3515_1999} La determinación de la adherencia se realiza siguiendo la COVENIN 3521:1999, que mide la resistencia a la tracción del mortero aplicado sobre placas metálicas o cerámicas estándar.\cite{covenin_3521_1999} En este ensayo, la temperatura de control es de $(23 \pm 2)^\circ C$ con una humedad relativa del $(50 \pm 5)\%$.\cite{covenin_3521_1999} 
+
+Un mortero que no alcanza la adherencia mínima requerida se clasifica como no conforme, y el Ingeniero debe investigar si la falla reside en la reactividad del cemento o en la degradación de los polímeros añadidos.
+
+Adicionalmente, la Norma COVENIN 1750-87 proporciona las especificaciones generales para edificios, donde se detalla la importancia de la correcta ejecución de frisos y revestimientos.\cite{covenin_1750_1987} 
+
+En el contexto del \acrshort{anc}, los productos que presentan 'falso fraguado' o inconsistencias en la trabajabilidad suelen ser analizados bajo la terminología de la COVENIN 2004-98 para precisar el tipo de falla (por ejemplo, segregación o exudación excesiva) y definir la ruta de recuperación adecuada.\cite{covenin_2004_1998}
+
+\subsection{Ingeniería de procesos y recuperación bajo la norma ISO 9001:2015}
+
+La gestión de la calidad estratégica se fundamenta en la norma ISO 9001:2015, la cual introdujo la Estructura de Alto Nivel (HLS) y un enfoque basado en riesgos. \cite{isotools_iso9001_2025} En la industria química, la capacidad de diferenciar técnicamente entre las diversas formas de tratar un producto no conforme es vital para mantener la trazabilidad y la integridad de los lotes.
+
+\subsubsection{Definiciones técnicas: Reproceso, Retrabajo y Reparación}
+
+Bajo la óptica de la ISO 9000:2015 (Fundamentos y Vocabulario) y su aplicación operativa en el capítulo 8.7 de la ISO 9001:2015, las acciones sobre las salidas no conformes se definen estrictamente para evitar ambigüedades en los procedimientos normalizados de trabajo (PNT).\cite{isotools_iso9001_2025}
+
+\begin{itemize}
+    \item Reproceso: Es la acción de someter un lote no conforme a una o más etapas del proceso de fabricación original que ya han sido validadas, con el fin de que cumpla con los requisitos iniciales.\cite{scribd_retrabajo_eq5_2025} 
+    
+    \item Retrabajo: Consiste en realizar acciones sobre un producto no conforme para que cumpla con los requisitos originales, pero empleando procedimientos que no forman parte del flujo de producción estándar.\cite{scribd_retrabajo_eq5_2025} 
+    
+    \item Reparación: A diferencia de los anteriores, la reparación busca hacer que el producto sea aceptable para su uso previsto, aunque no cumpla necesariamente con todos los requisitos originales del diseño.\cite{sg_systems_retrabajo_2025} 
+    
+    Esto suele requerir una concesión por parte del cliente o una aprobación especial del departamento de Control de Calidad tras evaluar los riesgos asociados.
+
+    \item Reclasificación: Es la decisión comercial y técnica de cambiar el grado o el mercado de un producto. 
+    
+\end{itemize}
+
+\subsubsection{Logística inversa y su rol en la industria química}
+
+La logística inversa es el proceso de planificar, implementar y controlar el flujo eficiente de materias primas, inventario en proceso y productos terminados desde el punto de consumo hacia el punto de origen para recuperar su valor o asegurar su disposición adecuada.\cite{sika_waste_2025}
+
+El Ingeniero Químico debe evaluar estos productos mediante un protocolo de 'Cuarentena y Segregación'.\cite{sg_systems_retrabajo_2025} Si el envase primario no ha sido violado, el material puede ser re-analizado y, si cumple con la especificación vigente, reintegrado al inventario de producto terminado. 
+
+Este proceso evita el desperdicio innecesario y es un pilar de la eficiencia operativa. Sin embargo, si el producto ha expirado o ha sufrido cambios químicos, como la polimerización parcial de una resina epóxica, la logística inversa dicta su tratamiento como residuo industrial o su posible uso en aplicaciones de menor valor agregado.\cite{sg_systems_retrabajo_2025}
+
+\subsubsection{Gestión del \acrshort{anc} como estrategia para reducir el Costo de No Calidad (\acrshort{conq})}
+
+En el contexto del aseguramiento de la calidad, se define como producto no conforme a todo aquel bien, materia prima o insumo que incumple con los requisitos preestablecidos, ya sean las especificaciones técnicas demandadas por el cliente, los estándares internos de fabricación o las normativas legales aplicables, tal como se establece en los fundamentos de la norma ISO 9000:2015. \cite{isotools_iso9001_2025}
+
+Debido a la criticidad que representa este material para la integridad del proceso, se requiere su segregación inmediata en un almacén de producto no conforme; este se define como un área física de acceso restringido, claramente delimitada y señalizada, destinada exclusivamente a la custodia temporal y aislamiento de dichos materiales. 
+
+Esta segregación física garantiza el cumplimiento de la cláusula 8.7 de la norma ISO 9001:2015 ("Control de las salidas no conformes") \cite{isotools_iso9001_2025} y las buenas prácticas de almacenamiento (COVENIN) \cite{aulafacil_reactivos_2025}, evitando su uso no intencionado, mezcla o despacho accidental mientras se determina su disposición final, ya sea para su reproceso, aceptación bajo concesión o desecho definitivo.
+
+Ahora bien, el Almacén de No Conforme no debe ser visto como un depósito de errores, sino como un laboratorio de recuperación de valor. El Costo de No Calidad (\acrshort{conq}) es la suma de los costos derivados de no hacer las cosas bien a la primera.\cite{ive_consultores_costes_2025} Estos se dividen en:
+
+\begin{itemize}
+    \item Costos de fallos internos: Desperdicio de materia prima, horas hombre invertidas en reprocesos, re-ensayos de laboratorio y obsolescencia en el alamcen.\cite{ive_consultores_costes_2025}
+    \item Costos de fallos externos: Quejas de clientes, devoluciones, penalizaciones contractuales y daño a la reputación de la marca. \cite{ive_consultores_costes_2025}
+\end{itemize}
+
+Una gestión eficiente permite identificar la causa raíz (RCA) de las no conformidades. Si un porcentaje elevado de lotes de mortero industrial requiere reproceso por granulometría fuera de rango, el análisis indica una falla en la selección de proveedores de arena o en el mantenimiento de los cedazos de ensayo.\cite{ive_consultores_costes_2025} 
+
+\subsection{Sostenibilidad industrial (ODS 12) y la Estrategia Sika 2028}
+
+La gestión de los productos fuera de especificación no es solo una cuestión de control de calidad, sino un pilar fundamental en la responsabilidad ambiental. El \acrshort{ods} 12 de la \acrshort{onu} promueve la producción y el consumo responsables, instando a las industrias a reducir drásticamente la generación de residuos.\cite{sika_un_sdgs_2025}
+
+\subsubsection{Economía Circular en la industria química de la construcción}
+
+La economía circular propone un cambio del modelo lineal 'tomar-hacer-desechar' a uno donde los materiales se mantengan en el ciclo productivo el mayor tiempo posible.\cite{sika_waste_2025} La recuperación de lotes en el \acrshort{anc} es la manifestación operativa de este concepto.
+
+\subsubsection{Casos de éxito y transferencia tecnológica}
+
+En Sika a nivel global se han adaptado diferentes soluciones que han avanzado significativamente en la reducción de residuos:
+
+\begin{itemize}
+    \item Sika Reino Unido: Logró la meta de 'Cero residuos a vertedero' mediante la reutilización de polvos de producción para la fabricación de bloques estilo Lego para uso en construcción interna, reciclando casi 1,000 toneladas de polvo en un año.\cite{sika_waste_2025}
+    \item Sika República Checa: Redujo en un 43\% la generación de polvo de cemento en su planta, capturando el material suspendido y reintegrándolo directamente al proceso de producción.\cite{sika_waste_2025}
+    \item Sika Brasil: Implementó el programa de logística inversa eureciclo, asegurando el reciclaje del 30\% de los envases post-consumo y logrando que el 60\% de sus empaques contengan materiales reciclados.\cite{sika_waste_2025}
+\end{itemize}
+
+Estas estrategias demuestran que el manejo de las 'salidas no conformes' es una oportunidad para innovar. Asi mismo, el Ingeniero Químico desempeña un papel de 'diseñador de circularidad' al encontrar rutas técnicas para que los materiales que ingresan al \acrshort{anc} no terminen en un vertedero industrial, cumpliendo así con la visión de 'Crecimiento Sostenible' de la corporación.\cite{sika_reporte_sostenibilidad_venezuela}
+
+La optimización del \acrshort{anc} en Sika Venezuela es un proyecto de ingeniería que integra la ciencia de materiales, la gestión de calidad y la sostenibilidad corporativa. Al aplicar las definiciones de la ISO 9001:2015 para distinguir entre reproceso y retrabajo, el Ingeniero Químico garantiza la trazabilidad necesaria en una industria de alto riesgo como la construcción. La comprensión profunda de la segregación de partículas y el uso del análisis granulométrico preventivo son las herramientas técnicas que blindan la calidad de los productos finales, reduciendo de manera sistemática el Costo de No Calidad (\acrshort{conq}).\cite{ive_consultores_costes_2025}
+
+Finalmente, la alineación con la Estrategia Sika 2028 y el ODS 12 transforma el cumplimiento normativo (COVENIN) en una ventaja competitiva. Cada kilogramo de producto fuera de especificación que es recuperado con éxito en la planta de Valencia representa una victoria para la rentabilidad de la empresa y para la preservación de los recursos naturales de Venezuela. La calidad, por tanto, no es un fin en sí mismo, sino un medio para construir infraestructuras seguras y un futuro industrial sostenible.

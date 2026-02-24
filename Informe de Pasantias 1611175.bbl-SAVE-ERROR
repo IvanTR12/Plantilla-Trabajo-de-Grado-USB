@@ -1,0 +1,1121 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{sika_historia_venezuela}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1d606cc94f6c61b09161e4b1eef8e506}{%
+           family={{Sika Venezuela}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{bibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorbibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authornamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \field{extraname}{1}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ven.sika.com/es/somos-sika/historia.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Historia - Sika Venezuela}
+      \verb{urlraw}
+      \verb https://ven.sika.com/es/somos-sika/historia.html
+      \endverb
+      \verb{url}
+      \verb https://ven.sika.com/es/somos-sika/historia.html
+      \endverb
+    \endentry
+    \entry{pactomundial_ods12}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=82993ad9e7be6e86d2f0d302d45d6a56}{%
+           family={{Pacto Mundial de la ONU España}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{82993ad9e7be6e86d2f0d302d45d6a56}
+      \strng{fullhash}{82993ad9e7be6e86d2f0d302d45d6a56}
+      \strng{fullhashraw}{82993ad9e7be6e86d2f0d302d45d6a56}
+      \strng{bibnamehash}{82993ad9e7be6e86d2f0d302d45d6a56}
+      \strng{authorbibnamehash}{82993ad9e7be6e86d2f0d302d45d6a56}
+      \strng{authornamehash}{82993ad9e7be6e86d2f0d302d45d6a56}
+      \strng{authorfullhash}{82993ad9e7be6e86d2f0d302d45d6a56}
+      \strng{authorfullhashraw}{82993ad9e7be6e86d2f0d302d45d6a56}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.pactomundial.org/ods/12-produccion-y-consumo-responsables/}}
+      \field{note}{Fecha de acceso: 15 de octubre de 2025}
+      \field{title}{ODS 12: Producción y consumo responsables}
+      \verb{urlraw}
+      \verb https://www.pactomundial.org/ods/12-produccion-y-consumo-responsables/
+      \endverb
+      \verb{url}
+      \verb https://www.pactomundial.org/ods/12-produccion-y-consumo-responsables/
+      \endverb
+    \endentry
+    \entry{bermudez_importancia_2018}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=cc8a58e0d6193d2b1b1277c183c7f720}{%
+           family={Bermúdez},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Universidad Privada del Norte}%
+      }
+      \strng{namehash}{cc8a58e0d6193d2b1b1277c183c7f720}
+      \strng{fullhash}{cc8a58e0d6193d2b1b1277c183c7f720}
+      \strng{fullhashraw}{cc8a58e0d6193d2b1b1277c183c7f720}
+      \strng{bibnamehash}{cc8a58e0d6193d2b1b1277c183c7f720}
+      \strng{authorbibnamehash}{cc8a58e0d6193d2b1b1277c183c7f720}
+      \strng{authornamehash}{cc8a58e0d6193d2b1b1277c183c7f720}
+      \strng{authorfullhash}{cc8a58e0d6193d2b1b1277c183c7f720}
+      \strng{authorfullhashraw}{cc8a58e0d6193d2b1b1277c183c7f720}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{http://hdl.handle.net/11537/15287}}
+      \field{title}{Importancia de la gestión de almacenes en las empresas: revisión de la literatura}
+      \field{type}{Trabajo de investigación}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb http://hdl.handle.net/11537/15287
+      \endverb
+      \verb{url}
+      \verb http://hdl.handle.net/11537/15287
+      \endverb
+    \endentry
+    \entry{sika_who_we_are}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=6c1b462919e4e8bbe4e71e48d26a52a8}{%
+           family={{Sika Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{bibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorbibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authornamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.sika.com/en/about-us/who-we-are.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Who we are - Sika Group}
+      \verb{urlraw}
+      \verb https://www.sika.com/en/about-us/who-we-are.html
+      \endverb
+      \verb{url}
+      \verb https://www.sika.com/en/about-us/who-we-are.html
+      \endverb
+    \endentry
+    \entry{sika_culture_comparably}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=fa6e83bb649326b443d711aa64df16c2}{%
+           family={{Comparably}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa6e83bb649326b443d711aa64df16c2}
+      \strng{fullhash}{fa6e83bb649326b443d711aa64df16c2}
+      \strng{fullhashraw}{fa6e83bb649326b443d711aa64df16c2}
+      \strng{bibnamehash}{fa6e83bb649326b443d711aa64df16c2}
+      \strng{authorbibnamehash}{fa6e83bb649326b443d711aa64df16c2}
+      \strng{authornamehash}{fa6e83bb649326b443d711aa64df16c2}
+      \strng{authorfullhash}{fa6e83bb649326b443d711aa64df16c2}
+      \strng{authorfullhashraw}{fa6e83bb649326b443d711aa64df16c2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.comparably.com/es-ES/companies/sika}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Sika Culture | Comparably}
+      \verb{urlraw}
+      \verb https://www.comparably.com/es-ES/companies/sika
+      \endverb
+      \verb{url}
+      \verb https://www.comparably.com/es-ES/companies/sika
+      \endverb
+    \endentry
+    \entry{sika_reporte_sostenibilidad_venezuela}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1d606cc94f6c61b09161e4b1eef8e506}{%
+           family={{Sika Venezuela}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{bibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorbibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authornamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ven.sika.com/es/sostenibilidad/reporte-sostenibilidad.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Reporte de Sostenibilidad - Sika Venezuela}
+      \verb{urlraw}
+      \verb https://ven.sika.com/es/sostenibilidad/reporte-sostenibilidad.html
+      \endverb
+      \verb{url}
+      \verb https://ven.sika.com/es/sostenibilidad/reporte-sostenibilidad.html
+      \endverb
+    \endentry
+    \entry{sika_structure}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=6c1b462919e4e8bbe4e71e48d26a52a8}{%
+           family={{Sika Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{bibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorbibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authornamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.sika.com/en/about-us/organization/organisation-structure.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Structure - Sika Group}
+      \verb{urlraw}
+      \verb https://www.sika.com/en/about-us/organization/organisation-structure.html
+      \endverb
+      \verb{url}
+      \verb https://www.sika.com/en/about-us/organization/organisation-structure.html
+      \endverb
+    \endentry
+    \entry{sika_mexico_soluciones}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=9f749e893ee11d47d2436bcf10179d61}{%
+           family={{Sika Mexico}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{9f749e893ee11d47d2436bcf10179d61}
+      \strng{fullhash}{9f749e893ee11d47d2436bcf10179d61}
+      \strng{fullhashraw}{9f749e893ee11d47d2436bcf10179d61}
+      \strng{bibnamehash}{9f749e893ee11d47d2436bcf10179d61}
+      \strng{authorbibnamehash}{9f749e893ee11d47d2436bcf10179d61}
+      \strng{authornamehash}{9f749e893ee11d47d2436bcf10179d61}
+      \strng{authorfullhash}{9f749e893ee11d47d2436bcf10179d61}
+      \strng{authorfullhashraw}{9f749e893ee11d47d2436bcf10179d61}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://mex.sika.com/}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Sika Mexico Soluciones para la construcción y la Industria}
+      \verb{urlraw}
+      \verb https://mex.sika.com/
+      \endverb
+      \verb{url}
+      \verb https://mex.sika.com/
+      \endverb
+    \endentry
+    \entry{sika_torres_santa_maria_fatima_venezuela}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1d606cc94f6c61b09161e4b1eef8e506}{%
+           family={{Sika Venezuela}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{bibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorbibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authornamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ven.sika.com/es/proyectos-referencia/residencial/torres-santa-maria-de-fatima.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Torres Santa Maria de Fatima - Sika Venezuela}
+      \verb{urlraw}
+      \verb https://ven.sika.com/es/proyectos-referencia/residencial/torres-santa-maria-de-fatima.html
+      \endverb
+      \verb{url}
+      \verb https://ven.sika.com/es/proyectos-referencia/residencial/torres-santa-maria-de-fatima.html
+      \endverb
+    \endentry
+    \entry{sika_products_venezuela}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1d606cc94f6c61b09161e4b1eef8e506}{%
+           family={{Sika Venezuela}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{bibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorbibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authornamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ven.sika.com/es/products.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{products - Sika Venezuela}
+      \verb{urlraw}
+      \verb https://ven.sika.com/es/products.html
+      \endverb
+      \verb{url}
+      \verb https://ven.sika.com/es/products.html
+      \endverb
+    \endentry
+    \entry{sika_ag_iso_45001_pdf}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f7324b04b69c76d05a2482f4f9217d4d}{%
+           family={{Sika AG}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{f7324b04b69c76d05a2482f4f9217d4d}
+      \strng{fullhash}{f7324b04b69c76d05a2482f4f9217d4d}
+      \strng{fullhashraw}{f7324b04b69c76d05a2482f4f9217d4d}
+      \strng{bibnamehash}{f7324b04b69c76d05a2482f4f9217d4d}
+      \strng{authorbibnamehash}{f7324b04b69c76d05a2482f4f9217d4d}
+      \strng{authornamehash}{f7324b04b69c76d05a2482f4f9217d4d}
+      \strng{authorfullhash}{f7324b04b69c76d05a2482f4f9217d4d}
+      \strng{authorfullhashraw}{f7324b04b69c76d05a2482f4f9217d4d}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://automotive.sika.com/dam/dms/global-industry/z/ISO_45001-ATM-AG-2023.pdf}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Sika AG [Certificado ISO 45001]}
+      \verb{urlraw}
+      \verb https://automotive.sika.com/dam/dms/global-industry/z/ISO_45001-ATM-AG-2023.pdf
+      \endverb
+      \verb{url}
+      \verb https://automotive.sika.com/dam/dms/global-industry/z/ISO_45001-ATM-AG-2023.pdf
+      \endverb
+    \endentry
+    \entry{sika_noticias_proyectos_venezuela}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1d606cc94f6c61b09161e4b1eef8e506}{%
+           family={{Sika Venezuela}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{bibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorbibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authornamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \field{extraname}{5}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ven.sika.com/es/sostenibilidad/key-information.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Noticias y proyectos - Sika Venezuela}
+      \verb{urlraw}
+      \verb https://ven.sika.com/es/sostenibilidad/key-information.html
+      \endverb
+      \verb{url}
+      \verb https://ven.sika.com/es/sostenibilidad/key-information.html
+      \endverb
+    \endentry
+    \entry{ive_consultores_costes_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=fabb17167e3611768021966cd6832e67}{%
+           family={{IVE Consultores}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{fabb17167e3611768021966cd6832e67}
+      \strng{fullhash}{fabb17167e3611768021966cd6832e67}
+      \strng{fullhashraw}{fabb17167e3611768021966cd6832e67}
+      \strng{bibnamehash}{fabb17167e3611768021966cd6832e67}
+      \strng{authorbibnamehash}{fabb17167e3611768021966cd6832e67}
+      \strng{authornamehash}{fabb17167e3611768021966cd6832e67}
+      \strng{authorfullhash}{fabb17167e3611768021966cd6832e67}
+      \strng{authorfullhashraw}{fabb17167e3611768021966cd6832e67}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025}
+      \field{title}{Costes de {No} {Calidad}, {Cuáles} son y {Cómo} {Calcularlos}}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://iveconsultores.com/costes-de-no-calidad/
+      \endverb
+      \verb{url}
+      \verb https://iveconsultores.com/costes-de-no-calidad/
+      \endverb
+    \endentry
+    \entry{lawand_covenin_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=2f79ea8390edb8927164694d053fdc0e}{%
+           family={Lawand},
+           familyi={L\bibinitperiod},
+           given={Pierre},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {YouTube}%
+      }
+      \strng{namehash}{2f79ea8390edb8927164694d053fdc0e}
+      \strng{fullhash}{2f79ea8390edb8927164694d053fdc0e}
+      \strng{fullhashraw}{2f79ea8390edb8927164694d053fdc0e}
+      \strng{bibnamehash}{2f79ea8390edb8927164694d053fdc0e}
+      \strng{authorbibnamehash}{2f79ea8390edb8927164694d053fdc0e}
+      \strng{authornamehash}{2f79ea8390edb8927164694d053fdc0e}
+      \strng{authorfullhash}{2f79ea8390edb8927164694d053fdc0e}
+      \strng{authorfullhashraw}{2f79ea8390edb8927164694d053fdc0e}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025}
+      \field{title}{{COVENIN} ({COMISIÓN} {VENEZOLANA} {DE} {NORMAS} {INDUSTRIALES}) - {Control} de {Calidad}}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.youtube.com/watch?v=JITNh1x4GLE
+      \endverb
+      \verb{url}
+      \verb https://www.youtube.com/watch?v=JITNh1x4GLE
+      \endverb
+    \endentry
+    \entry{covenin_1302_1996}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=5a8bbb062403243782b2b8e93c45a992}{%
+           family={{Comisión Venezolana de Normas Industriales}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{bibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorbibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authornamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \field{extraname}{1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025}
+      \field{title}{Norma {COVENIN} 1302:96 {Pinturas} {Emulsionadas} para {Uso} {Interior} y/o {Exterior}}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{1996}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://pandectasdigital.blogspot.com/2019/07/norma-covenin-130296-pinturas.html
+      \endverb
+      \verb{url}
+      \verb https://pandectasdigital.blogspot.com/2019/07/norma-covenin-130296-pinturas.html
+      \endverb
+    \endentry
+    \entry{covenin_737_1999}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=5a8bbb062403243782b2b8e93c45a992}{%
+           family={{Comisión Venezolana de Normas Industriales}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{bibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorbibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authornamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \field{extraname}{2}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025}
+      \field{title}{Norma {COVENIN} 737:1999 {Pinturas}, {Barnices}, {Lacas} y {Productos} {Relacionados}. {Determinación} de la {Densidad} (2da {Revisión})}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{1999}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://pandectasdigital.blogspot.com/2019/06/norma-covenin-7371999-pinturas-barnices.html
+      \endverb
+      \verb{url}
+      \verb https://pandectasdigital.blogspot.com/2019/06/norma-covenin-7371999-pinturas-barnices.html
+      \endverb
+    \endentry
+    \entry{covenin_1750_1987}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=5a8bbb062403243782b2b8e93c45a992}{%
+           family={{Comisión Venezolana de Normas Industriales}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{bibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorbibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authornamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \field{extraname}{3}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Proporcionado por FAU UCV}
+      \field{title}{Norma {Venezolana} {COVENIN} 1750-87 {Especificaciones} {Generales} para {Edificios}}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{1987}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.fau.ucv.ve/idec/normas_construccion/Norma1750_87_ESPECIFICACIONES.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.fau.ucv.ve/idec/normas_construccion/Norma1750_87_ESPECIFICACIONES.pdf
+      \endverb
+    \endentry
+    \entry{covenin_3515_1999}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=5a8bbb062403243782b2b8e93c45a992}{%
+           family={{Comisión Venezolana de Normas Industriales}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{bibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorbibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authornamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \field{extraname}{4}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025}
+      \field{title}{Norma {COVENIN} 3515:1999 ({IRAM} 1760:1996) {Adhesivos} a base de ligantes hidráulicos para baldosas cerámicas}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{1999}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://sigbs.sencamer.gob.ve/cgi-bin/koha/opac-retrieve-file.pl?id=db8d79fdb98bf4702ac329b5cf4aec90
+      \endverb
+      \verb{url}
+      \verb https://sigbs.sencamer.gob.ve/cgi-bin/koha/opac-retrieve-file.pl?id=db8d79fdb98bf4702ac329b5cf4aec90
+      \endverb
+    \endentry
+    \entry{covenin_356_1994}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=5a8bbb062403243782b2b8e93c45a992}{%
+           family={{Comisión Venezolana de Normas Industriales}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{bibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorbibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authornamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \field{extraname}{5}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Disponible a través de SENCAMER}
+      \field{title}{Norma {COVENIN} 356-94: {Aditivos} químicos utilizados en el concreto. {Especificaciones} (4ta {Revisión})}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{1994}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://sigbs.sencamer.gob.ve/cgi-bin/koha/opac-retrieve-file.pl?id=baaf7b7452cf014342be877a8dd39b3c
+      \endverb
+      \verb{url}
+      \verb https://sigbs.sencamer.gob.ve/cgi-bin/koha/opac-retrieve-file.pl?id=baaf7b7452cf014342be877a8dd39b3c
+      \endverb
+    \endentry
+    \entry{covenin_356_pandectas}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=5a8bbb062403243782b2b8e93c45a992}{%
+           family={{Comisión Venezolana de Normas Industriales}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{bibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorbibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authornamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \field{extraname}{6}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Publicado digitalmente por Pandectas Digital}
+      \field{title}{Norma {COVENIN} 356-94: {Aditivos} {Químicos} utilizados en el {Concreto}. {Especificaciones} (4ta {Revisión})}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{1994}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://pandectasdigital.blogspot.com/2018/10/norma-covenin-356-94-aditivos-quimicos.html
+      \endverb
+      \verb{url}
+      \verb https://pandectasdigital.blogspot.com/2018/10/norma-covenin-356-94-aditivos-quimicos.html
+      \endverb
+    \endentry
+    \entry{covenin_3521_1999}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=5a8bbb062403243782b2b8e93c45a992}{%
+           family={{Comisión Venezolana de Normas Industriales}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{bibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorbibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authornamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \field{extraname}{7}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Disponible a través de SENCAMER}
+      \field{title}{Norma {COVENIN} 3521:1999 {Morteros} adhesivos a base de ligantes hidráulicos. {Determinación} de la adherencia}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{1999}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://sigbs.sencamer.gob.ve/cgi-bin/koha/opac-retrieve-file.pl?id=a2d716a7c7c2d648bcead8a228d4d39e
+      \endverb
+      \verb{url}
+      \verb https://sigbs.sencamer.gob.ve/cgi-bin/koha/opac-retrieve-file.pl?id=a2d716a7c7c2d648bcead8a228d4d39e
+      \endverb
+    \endentry
+    \entry{covenin_2004_1998}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=5a8bbb062403243782b2b8e93c45a992}{%
+           family={{Comisión Venezolana de Normas Industriales}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{fullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{bibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorbibnamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authornamehash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhash}{5a8bbb062403243782b2b8e93c45a992}
+      \strng{authorfullhashraw}{5a8bbb062403243782b2b8e93c45a992}
+      \field{extraname}{8}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Repositorio FAU UCV}
+      \field{title}{Norma {Venezolana} {COVENIN} 2004-98 {Terminología} de la {Construcción}}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{1998}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.fau.ucv.ve/idec/normas_construccion/Norma2004_98_TERMINOLOGIA.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.fau.ucv.ve/idec/normas_construccion/Norma2004_98_TERMINOLOGIA.pdf
+      \endverb
+    \endentry
+    \entry{isotools_iso9001_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=500423095551a21abf44896c5041b189}{%
+           family={{ISOTools}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{500423095551a21abf44896c5041b189}
+      \strng{fullhash}{500423095551a21abf44896c5041b189}
+      \strng{fullhashraw}{500423095551a21abf44896c5041b189}
+      \strng{bibnamehash}{500423095551a21abf44896c5041b189}
+      \strng{authorbibnamehash}{500423095551a21abf44896c5041b189}
+      \strng{authornamehash}{500423095551a21abf44896c5041b189}
+      \strng{authorfullhash}{500423095551a21abf44896c5041b189}
+      \strng{authorfullhashraw}{500423095551a21abf44896c5041b189}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025}
+      \field{title}{Norma {ISO} 9001 - {Sistemas} de {Gestión} de {Calidad}}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.isotools.us/normas/calidad/iso-9001/
+      \endverb
+      \verb{url}
+      \verb https://www.isotools.us/normas/calidad/iso-9001/
+      \endverb
+    \endentry
+    \entry{scribd_retrabajo_eq5_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=860d569c28bad277b170f60b4c4ed966}{%
+           family={{Scribd}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{860d569c28bad277b170f60b4c4ed966}
+      \strng{fullhash}{860d569c28bad277b170f60b4c4ed966}
+      \strng{fullhashraw}{860d569c28bad277b170f60b4c4ed966}
+      \strng{bibnamehash}{860d569c28bad277b170f60b4c4ed966}
+      \strng{authorbibnamehash}{860d569c28bad277b170f60b4c4ed966}
+      \strng{authornamehash}{860d569c28bad277b170f60b4c4ed966}
+      \strng{authorfullhash}{860d569c28bad277b170f60b4c4ed966}
+      \strng{authorfullhashraw}{860d569c28bad277b170f60b4c4ed966}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Documento disponible en Scribd}
+      \field{title}{Retrabajo y {Reproceso} {Eq} 5}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.scribd.com/document/598861838/Retrabajo-y-reproceso-Eq-5
+      \endverb
+      \verb{url}
+      \verb https://www.scribd.com/document/598861838/Retrabajo-y-reproceso-Eq-5
+      \endverb
+    \endentry
+    \entry{sg_systems_retrabajo_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=3cc75b22098a0e7c6a0e829970e6fd13}{%
+           family={{SG Systems Global}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{3cc75b22098a0e7c6a0e829970e6fd13}
+      \strng{fullhash}{3cc75b22098a0e7c6a0e829970e6fd13}
+      \strng{fullhashraw}{3cc75b22098a0e7c6a0e829970e6fd13}
+      \strng{bibnamehash}{3cc75b22098a0e7c6a0e829970e6fd13}
+      \strng{authorbibnamehash}{3cc75b22098a0e7c6a0e829970e6fd13}
+      \strng{authornamehash}{3cc75b22098a0e7c6a0e829970e6fd13}
+      \strng{authorfullhash}{3cc75b22098a0e7c6a0e829970e6fd13}
+      \strng{authorfullhashraw}{3cc75b22098a0e7c6a0e829970e6fd13}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Glosario técnico de sistemas de gestión de planta}
+      \field{title}{Retrabajo - {Reprocesamiento} controlado}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://sgsystemsglobal.com/es/glosario/reprocesamiento-controlado-de-retrabajo/
+      \endverb
+      \verb{url}
+      \verb https://sgsystemsglobal.com/es/glosario/reprocesamiento-controlado-de-retrabajo/
+      \endverb
+    \endentry
+    \entry{sika_waste_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=6c1b462919e4e8bbe4e71e48d26a52a8}{%
+           family={{Sika Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{bibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorbibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authornamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \field{extraname}{3}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Dimensión ambiental de la Estrategia de Sostenibilidad Sika}
+      \field{title}{Waste and {Circular} {Economy} - {Sustainability}}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sika.com/en/sustainability/environmental-dimension/waste.html
+      \endverb
+      \verb{url}
+      \verb https://www.sika.com/en/sustainability/environmental-dimension/waste.html
+      \endverb
+    \endentry
+    \entry{aulafacil_reactivos_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=a007592869f69114d96e4da798b7e4d8}{%
+           family={{AulaFacil}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{a007592869f69114d96e4da798b7e4d8}
+      \strng{fullhash}{a007592869f69114d96e4da798b7e4d8}
+      \strng{fullhashraw}{a007592869f69114d96e4da798b7e4d8}
+      \strng{bibnamehash}{a007592869f69114d96e4da798b7e4d8}
+      \strng{authorbibnamehash}{a007592869f69114d96e4da798b7e4d8}
+      \strng{authornamehash}{a007592869f69114d96e4da798b7e4d8}
+      \strng{authorfullhash}{a007592869f69114d96e4da798b7e4d8}
+      \strng{authorfullhashraw}{a007592869f69114d96e4da798b7e4d8}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Guía técnica sobre seguridad química y segregación de sustancias}
+      \field{title}{Almacenamiento de reactivos e incompatibilidades}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.aulafacil.com/uploads/cursos/5884/19704_2239-iv-91-almacenamiento-reactivos-incompatibilidades.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.aulafacil.com/uploads/cursos/5884/19704_2239-iv-91-almacenamiento-reactivos-incompatibilidades.pdf
+      \endverb
+    \endentry
+    \entry{sika_un_sdgs_2025}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=6c1b462919e4e8bbe4e71e48d26a52a8}{%
+           family={{Sika Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Sika AG}%
+      }
+      \strng{namehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{bibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorbibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authornamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \field{extraname}{4}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accedido: 30 de diciembre de 2025. Documento técnico sobre la contribución de Sika a los Objetivos de Desarrollo Sostenible}
+      \field{title}{{SIKA} {AND} {THE} {UN} {SDGs}}
+      \field{type}{techreport}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sika.com/dam/dms/corporate/media/glo-ar-24-sika-and-the-UN-SGDs.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.sika.com/dam/dms/corporate/media/glo-ar-24-sika-and-the-UN-SGDs.pdf
+      \endverb
+    \endentry
+    \entry{ViaIndustrial_RotapRX30_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=14a39bed2a2001486d422684ba0b62ac}{%
+           family={{EQUIPOS INDUSTRUALES FENIX SAS}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Viaindustrial.com}%
+      }
+      \strng{namehash}{14a39bed2a2001486d422684ba0b62ac}
+      \strng{fullhash}{14a39bed2a2001486d422684ba0b62ac}
+      \strng{fullhashraw}{14a39bed2a2001486d422684ba0b62ac}
+      \strng{bibnamehash}{14a39bed2a2001486d422684ba0b62ac}
+      \strng{authorbibnamehash}{14a39bed2a2001486d422684ba0b62ac}
+      \strng{authornamehash}{14a39bed2a2001486d422684ba0b62ac}
+      \strng{authorfullhash}{14a39bed2a2001486d422684ba0b62ac}
+      \strng{authorfullhashraw}{14a39bed2a2001486d422684ba0b62ac}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Tamizadora WS TYLER RO-TAP RX-30 RO-TAP-RX-30 ws-tyler P242025}}
+      \field{urlday}{2}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.viaindustrial.com/tamizadora-ws-tyler-ro-tap-rx-30-ro-tap-rx-30-ws-tyler/pp/P242025/
+      \endverb
+      \verb{url}
+      \verb https://www.viaindustrial.com/tamizadora-ws-tyler-ro-tap-rx-30-ro-tap-rx-30-ws-tyler/pp/P242025/
+      \endverb
+    \endentry
+    \entry{AD_MXMF50_2002}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=3e2b4172deb965c0d55d53a2586422c1}{%
+           family={{A\&D Company, Limited}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {A\&D}%
+      }
+      \strng{namehash}{3e2b4172deb965c0d55d53a2586422c1}
+      \strng{fullhash}{3e2b4172deb965c0d55d53a2586422c1}
+      \strng{fullhashraw}{3e2b4172deb965c0d55d53a2586422c1}
+      \strng{bibnamehash}{3e2b4172deb965c0d55d53a2586422c1}
+      \strng{authorbibnamehash}{3e2b4172deb965c0d55d53a2586422c1}
+      \strng{authornamehash}{3e2b4172deb965c0d55d53a2586422c1}
+      \strng{authorfullhash}{3e2b4172deb965c0d55d53a2586422c1}
+      \strng{authorfullhashraw}{3e2b4172deb965c0d55d53a2586422c1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Versión en Español. Se utiliza la página 36 para la sección de especificaciones.}
+      \field{title}{{MX-50 / MF-50 Manual de instrucciones}}
+      \field{year}{2002}
+      \field{pages}{36}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://www.aandd.jp/products/manual/balances/mx_mf_es.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.aandd.jp/products/manual/balances/mx_mf_es.pdf
+      \endverb
+    \endentry
+    \entry{sika_nuevo_jefe_construccion_venezuela}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1d606cc94f6c61b09161e4b1eef8e506}{%
+           family={{Sika Venezuela}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{bibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorbibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authornamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \field{extraname}{6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ven.sika.com/es/noticias-sika/new-head-construction-and-member-of-group-management.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Nuevo Jefe de Construcción y Miembro de la Dirección del Grupo - Sika Venezuela}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://ven.sika.com/es/noticias-sika/new-head-construction-and-member-of-group-management.html
+      \endverb
+      \verb{url}
+      \verb https://ven.sika.com/es/noticias-sika/new-head-construction-and-member-of-group-management.html
+      \endverb
+    \endentry
+    \entry{sika_imprint_venezuela}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1d606cc94f6c61b09161e4b1eef8e506}{%
+           family={{Sika Venezuela}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{fullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{bibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorbibnamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authornamehash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhash}{1d606cc94f6c61b09161e4b1eef8e506}
+      \strng{authorfullhashraw}{1d606cc94f6c61b09161e4b1eef8e506}
+      \field{extraname}{7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ven.sika.com/es/footer/imprint.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Imprint - Sika Venezuela}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://ven.sika.com/es/footer/imprint.html
+      \endverb
+      \verb{url}
+      \verb https://ven.sika.com/es/footer/imprint.html
+      \endverb
+    \endentry
+    \entry{sika_group_management}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=6c1b462919e4e8bbe4e71e48d26a52a8}{%
+           family={{Sika Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{bibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorbibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authornamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \field{extraname}{5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.sika.com/en/about-us/organization/group-management.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Group Management - Sika Group}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.sika.com/en/about-us/organization/group-management.html
+      \endverb
+      \verb{url}
+      \verb https://www.sika.com/en/about-us/organization/group-management.html
+      \endverb
+    \endentry
+    \entry{sika_board_of_directors}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=6c1b462919e4e8bbe4e71e48d26a52a8}{%
+           family={{Sika Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{fullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{bibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorbibnamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authornamehash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhash}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \strng{authorfullhashraw}{6c1b462919e4e8bbe4e71e48d26a52a8}
+      \field{extraname}{6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.sika.com/en/about-us/organization/board-of-directors.html}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{Board of Directors - Sika Group}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.sika.com/en/about-us/organization/board-of-directors.html
+      \endverb
+      \verb{url}
+      \verb https://www.sika.com/en/about-us/organization/board-of-directors.html
+      \endverb
+    \endentry
+    \entry{sika_torres_santa_maria_fatima_colombia_pdf}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=29ae2275ef0d8cc1433c9bb02b118a1b}{%
+           family={{Sika Colombia}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{29ae2275ef0d8cc1433c9bb02b118a1b}
+      \strng{fullhash}{29ae2275ef0d8cc1433c9bb02b118a1b}
+      \strng{fullhashraw}{29ae2275ef0d8cc1433c9bb02b118a1b}
+      \strng{bibnamehash}{29ae2275ef0d8cc1433c9bb02b118a1b}
+      \strng{authorbibnamehash}{29ae2275ef0d8cc1433c9bb02b118a1b}
+      \strng{authornamehash}{29ae2275ef0d8cc1433c9bb02b118a1b}
+      \strng{authorfullhash}{29ae2275ef0d8cc1433c9bb02b118a1b}
+      \strng{authorfullhashraw}{29ae2275ef0d8cc1433c9bb02b118a1b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://col.sika.com/dms/getdocument.get/e6acb9fa-1aad-4f7d-a7ec-6e51456f4198/co-proyectosdereferencia-torressantamariadefatima.pdf}}
+      \field{note}{Fecha de acceso: 28 de septiembre de 2025}
+      \field{title}{TORRES SANTA MARÍA DE FÁTIMA PASTO}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://col.sika.com/dms/getdocument.get/e6acb9fa-1aad-4f7d-a7ec-6e51456f4198/co-proyectosdereferencia-torressantamariadefatima.pdf
+      \endverb
+      \verb{url}
+      \verb https://col.sika.com/dms/getdocument.get/e6acb9fa-1aad-4f7d-a7ec-6e51456f4198/co-proyectosdereferencia-torressantamariadefatima.pdf
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

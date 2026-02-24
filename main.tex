@@ -1,0 +1,264 @@
+\documentclass[letterpaper, 12pt]{article}
+
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\usepackage{bookmark}
+\usepackage{geometry}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{booktabs}
+\usepackage[backend=biber, style=ieee, sorting=none]{biblatex}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{pdfpages}
+\usepackage{pgffor}
+\usepackage[T1]{fontenc}
+\usepackage{siunitx} % Paquete recomendado para manejar unidades S.I.
+\usepackage[acronym,nopostdot,nogroupskip,nonumberlist,toc]{glossaries}
+\usepackage{times}
+\usepackage{censor}
+\usepackage{tocloft}
+\usepackage{hyperref}
+
+\setglossarypreamble[acronym]{\vspace*{18pt}}
+
+\addbibresource{pasantia.bib}
+
+\titleformat*{\section}{\vspace*{2cm}
+\fontsize{14pt}{0pt}\bfseries}
+\titleformat*{\subsection}{\fontsize{12pt}{0pt}\bfseries}
+\titlespacing*{\section}{0pt}{0pt}{0pt}
+\titlespacing*{\subsection}{0pt}{18pt}{18pt}
+\titlespacing*{\subsubection}{0pt}{18pt}{18pt}
+
+\DeclareBibliographyCategory{cited}
+\AtEveryCitekey{\addtocategory{cited}{\thefield{entrykey}}}
+
+\geometry{
+    letterpaper,
+    left=3cm,
+    right=2cm,
+    top=2cm,
+    bottom=2cm}
+
+
+\makeglossaries
+
+\renewcommand{\cfttabpresnum}{Cuadro }
+
+\renewcommand{\cfttabaftersnum}{: }
+
+\setlength{\cfttabnumwidth}{5em}
+
+\renewcommand{\cftfigpresnum}{Figura }
+
+\renewcommand{\cftfigaftersnum}{: }
+
+\setlength{\cftfignumwidth}{5em}
+
+\clubpenalty=10000
+\widowpenalty=10000
+
+
+\newacronym{anc}{ANC}{Almacén de No Conforme}
+\newacronym{ods}{ODS}{Objetivo de Desarrollo Sostenible}
+\newacronym{covenin}{COVENIN}{Consejo Venezolano de Normalización y Calidad}
+\newacronym{ghg}{GHG}{Gases de Efecto Invernadero}
+\newacronym{esg}{ESG}{Environmental, Social and Governance}
+\newacronym{onu}{ONU}{Organización de las Naciones Unidas}
+\newacronym{pyl}{P\&L}{Ganancias y Pérdidas}
+\newacronym{iyd}{I+D}{Investigación y Desarrollo}
+\newacronym{sencamer}{SENCAMER}{Servicio Autónomo Nacional de Normalización, Calidad, Metrología y Reglamentaciones Técnicas}
+\newacronym{conq}{CONQ}{Costo de No Calidad}
+
+\hypersetup{
+    pdftitle = {Recuperación de Productos Fuera de Especificación en el Sector de Pinturas, Recubrimientos y Construcción},
+    pdfauthor = {Ivan Eduardo Carlos Tortolero Rincones},
+    pdfsubject = {Informe de Pasantía},
+    pdfkeywords = {Productos No Conformes, Recuperación de Valor, Normas COVENIN, Sostenibilidad Industrial, Ingeniería de Procesos}
+}
+
+\begin{document}
+
+
+
+\spacing{1.5}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\newcounter{Capitulos}
+\setcounter{Capitulos}{1}
+
+\newcommand{\titulo}[1]{
+\newpage
+\clearpage
+\thispagestyle{empty}
+\section*{\begin{center}{\uppercase{\textbf{#1}}}\end{center}}
+\addcontentsline{toc}{section}{#1}
+\addtocounter{section}{1}
+}
+
+\newcommand{\capitulo}[1]{
+\newpage
+\clearpage
+\thispagestyle{empty}
+\section*{\begin{center}{\uppercase{\textbf{Capitulo}} \arabic{Capitulos}}\\
+\normalsize{\uppercase{#1}}\end{center}}
+\addcontentsline{toc}{section}{Capitulo \arabic{Capitulos}: #1}
+\addtocounter{Capitulos}{1}
+\addtocounter{section}{1}
+}
+
+
+\setlength{\parindent}{0.75cm}
+
+
+\title{} % Empty title to avoid a default title being printed by \maketitle
+\author{} % Empty author to avoid a default author being printed by \maketitle
+\date{} % Empty date to avoid a default date being printed by \maketitle
+
+
+
+\begin{titlepage}
+  \centering
+
+  % Logo (Reemplaza "logo.png" con el nombre de tu archivo de logo)
+  \includegraphics[width=0.2\textwidth]{logo.png}\\[0.2cm] % Adjust width as needed
+\begin{singlespace}
+  UNIVERSIDAD SIMÓN BOLÍVAR\\
+    DECANATO DE ESTUDIOS PROFESIONALES\\
+COORDINACIÓN DE INGENIERÍA QUÍMICA\\
+\end{singlespace}
+    
+\vspace*{\fill}
+{\textbf{\MakeUppercase{Recuperación de Productos Fuera de Especificación en el Sector de Pinturas, Recubrimientos y Construcción}}}\\
+\vspace*{\fill}
+Por:\\
+Ivan Eduardo Carlos Tortolero Rincones\\
+
+
+
+\vspace*{\fill}
+
+\begin{singlespace}
+\textbf{INFORME DE PASANTÍA}\\
+Presentado ante la Ilustre Universidad Simón Bolívar\\
+como requisito parcial para optar al título de\\
+Ingeniería Química\\  
+\end{singlespace}
+
+
+\vspace*{\fill}
+Sartenejas, Febrero de 2026
+
+\end{titlepage}
+
+\newpage
+
+\begin{titlepage}
+  \centering
+
+  % Logo (Reemplaza "logo.png" con el nombre de tu archivo de logo)
+  \includegraphics[width=0.2\textwidth]{logo.png}\\[0.2cm] % Adjust width as needed
+
+\begin{singlespace}
+  UNIVERSIDAD SIMÓN BOLÍVAR\\
+    DECANATO DE ESTUDIOS PROFESIONALES\\
+COORDINACIÓN DE INGENIERÍA QUÍMICA\\
+\end{singlespace}
+
+\vspace*{\fill}
+{\textbf{\MakeUppercase{Recuperación de Productos Fuera de Especificación en el Sector de Pinturas, Recubrimientos y Construcción}}}\\
+\vspace*{\fill}
+Por:\\
+Ivan Eduardo Carlos Tortolero Rincones\\
+
+
+\vspace*{\fill}
+
+Realizado con la asesoría de:\\
+
+\begin{singlespace}
+Tutor Académico: Prof. Fernando Morales\\
+Tutor Industrial: Lic. Patricia Semeco
+\end{singlespace}
+
+
+\vspace*{\fill}
+
+\begin{singlespace}
+\textbf{INFORME DE PASANTÍA}\\
+Presentado ante la Ilustre Universidad Simón Bolívar\\
+como requisito parcial para optar al título de\\
+Ingeniería Química\\  
+\end{singlespace}
+
+
+\vspace*{\fill}
+Sartenejas, Febrero de 2026
+
+\end{titlepage}
+
+\include{acta}
+
+\pagenumbering{roman}
+\setcounter{page}{4}
+
+\newpage
+\include{Resumen}
+
+
+\newpage
+\include{dedicatorias}
+
+\newpage
+\include{agradecimientos}
+
+\newpage
+\tableofcontents
+
+\newpage
+\listoftables
+
+\newpage
+\listoffigures
+
+\newpage
+
+\singlespacing
+\glsaddall
+{%
+  \let\oldaddcontentsline\addcontentsline
+  \renewcommand{\addcontentsline}[3]{}%
+  \printglossary[type=\acronymtype, title=Lista de Abreviaturas]%
+  \let\addcontentsline\oldaddcontentsline
+}
+\spacing{1.5}
+\newpage
+
+\setlength{\parskip}{18pt}
+\include{Introduccion}
+\setcounter{section}{0}
+\include{Empresa}
+\include{Marco}
+\include{Metodologia}
+\include{Resultados}
+\include{Conclusiones}
+\include{Referencias}
+
+\end{document}
